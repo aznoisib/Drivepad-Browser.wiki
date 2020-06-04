@@ -13,6 +13,7 @@ For a better experience, while using our Service, I may require you to provide u
 Drivepad Browser need permissions below;
 
 - Storage
+- Location
 
 Here are what these permissions do in details; 
 
@@ -25,6 +26,13 @@ Here are what these permissions do in details;
 **permission.ACCESS_WIFI_STATE: Allows applications to access information about Wi-Fi networks.**
 
 **permission.ACCESS_NETWORK_STATE: Allows applications to access information about networks.**
+
+**permission.ACCESS_FINE_LOCATION: Allows an app to access precise location.**
+
+**permission.ACCESS_COARSE_LOCATION Allows an app to access approximate location.**
+
+**permission.ACCESS_BACKGROUND_LOCATION Allows an app to access location in the background.**
+
 
 ---
 
