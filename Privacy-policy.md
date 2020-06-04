@@ -19,10 +19,6 @@ Here are what these permissions do in details;
 
 **permission.INTERNET: Needed to access the internet for browsing.**
 
-**permission.WRITE_EXTERNAL_STORAGE: Needed for downloading files and backing up data.**
-
-**permission.READ_EXTERNAL_STORAGE: Needed for downloading files and restoring data.**
-
 **permission.ACCESS_WIFI_STATE: Allows applications to access information about Wi-Fi networks.**
 
 **permission.ACCESS_NETWORK_STATE: Allows applications to access information about networks.**
@@ -32,6 +28,10 @@ Here are what these permissions do in details;
 **permission.ACCESS_COARSE_LOCATION Allows an app to access approximate location.**
 
 **permission.ACCESS_BACKGROUND_LOCATION Allows an app to access location in the background.**
+
+**permission.WRITE_EXTERNAL_STORAGE: Needed for downloading files and backing up data.**
+
+**permission.READ_EXTERNAL_STORAGE: Needed for downloading files and restoring data.**
 
 
 ---
