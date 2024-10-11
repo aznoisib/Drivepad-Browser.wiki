@@ -1,6 +1,6 @@
-# DPbrowser Privacy Policy
+# Drivepad Browser Privacy Policy
 
-This privacy policy statement is created to clearly state the developer's policies with respect to data collection, usage, and security. These policies are stated to ensure you know what personal details you may or may not disclose when the software is being utilized, and the choices you have associated with that data. If you decide to continue using DPbrowser, it means you accept to adhere and abide by all the terms and conditions stated by the developer in this policy. 
+This privacy policy statement is created to clearly state the developer's policies with respect to data collection, usage, and security. These policies are stated to ensure you know what personal details you may or may not disclose when the software is being utilized, and the choices you have associated with that data. If you decide to continue using Drivepad Browser, it means you accept to adhere and abide by all the terms and conditions stated by the developer in this policy. 
 Kindly note that this Privacy Policy applies only to this software. The developer would not be held responsible for the content or privacy practices on any third party app not operated by the developer to which this software links, or that links to this software. Therefore, it is advisable to read up the privacy policies of third party services that may be linked to this software.
 
 ---
@@ -10,9 +10,10 @@ Kindly note that this Privacy Policy applies only to this software. The develope
 For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, and the enablement of certain device permissions. These permissions need to be enabled for the software to work properly on the device on which the software's services are intended. The information that the developer requests with regards to these permissions will be retained on your device and is not collected by the developer in any way. 
 
 
-DPbrowser need permissions below;
+Drivepad Browser need permissions below;
 
 - Internet
+- Storage
 
 Here are what these permissions do in details; 
 
@@ -21,6 +22,10 @@ Here are what these permissions do in details;
 **permission.ACCESS_WIFI_STATE: Allows applications to access information about Wi-Fi networks.**
 
 **permission.ACCESS_NETWORK_STATE: Allows applications to access information about networks.**
+
+**permission.WRITE_EXTERNAL_STORAGE: Needed for downloading files and backing up data.**
+
+**permission.READ_EXTERNAL_STORAGE: Needed for downloading files and restoring data.**
 
 
 ---
@@ -41,7 +46,7 @@ Link to privacy policy of third party service providers used by the app
 
 ## Crash reports sending
 
-DPbrowser is stable and works fine but you may still experience few errors and crashes. The information about these crashes is important to us so the issues can be fixed immediately and the software is running efficiently again. Although the developer is able to get reports when the app crashes, you can also speed up the process by informing the developer. If you encounter a bug during the use of this software, please open an [issue](https://github.com/aznoisib/Drivepad-Browser/issues/new) on GitHub and it will be fixed in due time. When submitting a crash report, please provide a logcat to help the developer pinpoint the cause of the crash quickly and fix it accordingly. 
+Drivepad Browser is stable and works fine but you may still experience few errors and crashes. The information about these crashes is important to us so the issues can be fixed immediately and the software is running efficiently again. Although the developer is able to get reports when the app crashes, you can also speed up the process by informing the developer. If you encounter a bug during the use of this software, please open an [issue](https://github.com/aznoisib/Drivepad-Browser/issues/new) on GitHub and it will be fixed in due time. When submitting a crash report, please provide a logcat to help the developer pinpoint the cause of the crash quickly and fix it accordingly. 
 
 ---
 
@@ -53,7 +58,7 @@ With these third-party libraries contained in the software, your information, in
 
 ## Links To Other Sites
 
-DPbrowser contains links to other services that are not directly operated by the developer. If you click on a third party library webpage or license URL, you will be directed to that third party's site.
+Drivepad Browser contains links to other services that are not directly operated by the developer. If you click on a third party library webpage or license URL, you will be directed to that third party's site.
 The developer has no control over and assumes no responsibility for the content, privacy policies or practices of any third party sites or services.
 There are also links within the app that redirects you to the project's repository on Github.
 
@@ -72,7 +77,7 @@ It is advisable to check this policy periodically for any changes. Minor changes
 
 ## Disclaimer
 
-DPbrowser is created with the intention of providing a more efficient way of surfing the internet. There is no security threat associated with the operations and utilization of DPbrowser. You may, however, decide to surf through websites that are forbidden in your country or, locale and this may lead to legal cases. The developer will not be held accountable for how you decide to use this software and for contents you decide to browse using the software. 
+Drivepad Browser is created with the intention of providing a more efficient way of surfing the internet. There is no security threat associated with the operations and utilization of Drivepad Browser. You may, however, decide to surf through websites that are forbidden in your country or, locale and this may lead to legal cases. The developer will not be held accountable for how you decide to use this software and for contents you decide to browse using the software. 
 
 ---
 
